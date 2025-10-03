@@ -1,0 +1,116 @@
+{
+  "features": [
+    {
+      "icon": "🔬",
+      "title": "Inspired by Nature",
+      "description": "Mimics natural selection and genetic evolution to solve AI problems efficiently."
+    },
+    {
+      "icon": "⚙️",
+      "title": "Problem Solving via Evolution",
+      "description": "Uses evolutionary techniques like crossover and mutation for better solutions."
+    },
+    {
+      "icon": "🧠",
+      "title": "AI Meets Biology",
+      "description": "Combines artificial intelligence with biological principles for smart design."
+    },
+    {
+      "icon": "🚀",
+      "title": "Fast Optimization",
+      "description": "Quickly finds optimized solutions through iterative improvement."
+    },
+    {
+      "icon": "🔄",
+      "title": "Self-improving Algorithms",
+      "description": "Continuously evolves its own algorithms for smarter results over time."
+    }
+  ],
+  "howItWorks": [
+    {
+      "icon": "🔄",
+      "title": "Initialization",
+      "description": "Create random population"
+    },
+    {
+      "icon": "✅",
+      "title": "Selection",
+      "description": "Choose the best solutions"
+    },
+    {
+      "icon": "🧬",
+      "title": "Crossover & Mutation",
+      "description": "Mix and improve solutions"
+    },
+    {
+      "icon": "♻️",
+      "title": "Repeat",
+      "description": "Iterate until the optimal result"
+    }
+  ],
+  "values": [
+    {
+      "icon": "bi bi-lightbulb-fill",
+      "title": "Innovation",
+      "description": "We introduce nature-inspired algorithms to push AI beyond traditional boundaries."
+    },
+    {
+      "icon": "bi bi-gear-fill",
+      "title": "Adaptability",
+      "description": "Our AI evolves with changing environments for maximum efficiency."
+    },
+    {
+      "icon": "bi bi-shield-lock-fill",
+      "title": "Reliability",
+      "description": "Robust and secure systems that deliver consistent performance."
+    }
+  ],
+  "team": [
+    {
+      "name": "Dr. Ayesha Khan",
+      "role": "AI Research Lead",
+      "image": "https://img.freepik.com/free-photo/3d-cartoon-style-character_23-2151034019.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+      "name": "Michael Smith",
+      "role": "Genetic Algorithm Specialist",
+      "image": "https://d1v0ynld5x949x.cloudfront.net/Images/11377/10454177_image.jpg"
+    },
+    {
+      "name": "Sophia Lee",
+      "role": "Machine Learning Engineer",
+      "image": "https://thumbs.dreamstime.com/b/panda-eating-bamboo-cartoon-373788267.jpg"
+    },
+    {
+      "name": "Ali Raza",
+      "role": "Full Stack Developer",
+      "image": "https://images.template.net/wp-content/uploads/2015/04/Cartoon-Love-Drawing-Template.jpg"
+    }
+  ],
+  "links": [
+    {
+      "title": "OpenAI API",
+      "category": "API",
+      "description": "Access powerful language models for various AI tasks.",
+      "link": "https://openai.com/api"
+    },
+    {
+      "title": "Hugging Face Datasets",
+      "category": "Dataset",
+      "description": "Huge collection of datasets for machine learning projects.",
+      "link": "https://huggingface.co/datasets"
+    },
+    {
+      "title": "TensorFlow",
+      "category": "Tool",
+      "description": "An open-source machine learning platform by Google.",
+      "link": "https://www.tensorflow.org/"
+    },
+    {
+      "title": "Google AI Blog",
+      "category": "Learn",
+      "description": "Stay updated with research and developments in AI.",
+      "link": "https://ai.googleblog.com/"
+    }
+  ]
+}

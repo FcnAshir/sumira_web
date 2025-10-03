@@ -1,0 +1,599 @@
+.navbar-gradient {
+  background: linear-gradient(135deg,
+      rgba(74, 0, 140, .95),
+      rgba(0, 191, 255, .8),
+      rgba(111, 0, 165, .85),
+      rgba(85, 0, 130, .75));
+  color: #fff;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.75rem;
+}
+
+.carousel-item {
+  height: 100vh;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.carousel-caption {
+  bottom: 30%;
+}
+
+.carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 1.25rem;
+}
+
+.carousel-caption .btn {
+  margin-top: 1rem;
+}
+
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.carousel-caption {
+  z-index: 2;
+}
+
+.btn-theme {
+  position: relative;
+  background: linear-gradient(135deg, #4a008c, #00bfff, #6f00a5, #550082);
+  color: white;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 5px;
+  z-index: 1;
+  color: white;
+  box-shadow: 0 0 8px rgba(0, 191, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.btn-theme::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(135deg, #4a008c, #00bfff, #6f00a5, #550082);
+  border-radius: 8px;
+  z-index: -1;
+}
+
+.btn-theme:hover {
+  box-shadow: 0 0 12px rgba(111, 0, 165, 0.9);
+}
+
+.about-bg {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+  padding: 60px 20px;
+}
+
+.highlight-text {
+  color: #ff3c3c;
+}
+
+.custom-bg-gradient {
+  background: linear-gradient(135deg,
+      rgba(50, 0, 90, 0.98),
+      rgba(0, 150, 200, 0.85),
+      rgba(80, 0, 120, 0.9),
+      rgba(60, 0, 100, 0.85));
+  color: #fff;
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, rgba(74, 0, 140, 0.95), rgba(0, 191, 255, 0.8));
+  color: white;
+  border: none;
+}
+
+.how-it-works-section {
+  background: linear-gradient(to right, #1a1a2e, #16213e);
+}
+
+.how-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 255, 255, 0.3);
+}
+
+.how-card .icon {
+  font-size: 2.5rem;
+}
+
+.bg-gradient {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.btn-theme {
+  background-color: #17a2b8;
+  color: white;
+  border: none;
+}
+
+.btn-theme:hover {
+  background-color: #138496;
+}
+
+.how-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.how-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Alternate Purple Gradient Options */
+
+.bg-gradient {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+  padding: 60px 20px;
+}
+
+.subscribe-section {
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  padding: 80px 20px;
+  color: white;
+}
+
+.subscribe-section h2,
+.subscribe-section p {
+  color: #fff;
+}
+
+.subscribe-section .form-control {
+  height: 50px;
+  border: none;
+  border-radius: 0;
+  font-size: 1rem;
+}
+
+.subscribe-section .form-control:focus {
+  box-shadow: none;
+  outline: none;
+}
+
+.btn-subscribe {
+  background: linear-gradient(135deg,
+      rgba(50, 0, 90, 0.98),
+      rgba(0, 150, 200, 0.85),
+      rgba(80, 0, 120, 0.9),
+      rgba(60, 0, 100, 0.85));
+  color: #fff;
+  border: none;
+  padding: 0 25px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-subscribe:hover {
+  background-color: #5511aa;
+}
+
+.about-hero {
+  position: relative;
+  height: 70vh;
+  background: url('https://static.scientificamerican.com/sciam/cache/file/369152DA-8A6D-4990-B051821507732C5E_source.jpg?w=600') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.about-hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg,
+      rgba(74, 0, 140, 0.8),
+      rgba(0, 191, 255, 0.7),
+      rgba(111, 0, 165, 0.75),
+      rgba(85, 0, 130, 0.7));
+  z-index: 1;
+}
+
+.about-hero .container {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.about-hero h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.about-hero p {
+  font-size: 1.4rem;
+  margin-top: 15px;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, rgba(74, 0, 140, 0.95), rgba(0, 191, 255, 0.8));
+  color: white;
+  border: none;
+}
+
+
+/* Team Image */
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.value-card {
+  background: linear-gradient(135deg, rgba(74, 0, 140, 0.95), rgba(0, 191, 255, 0.8));
+  color: white;
+  border: none;
+}
+
+.contact-hero {
+  position: relative;
+  height: 70vh;
+  background: url('https://static.scientificamerican.com/sciam/cache/file/369152DA-8A6D-4990-B051821507732C5E_source.jpg?w=600') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.contact-hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg,
+      rgba(74, 0, 140, 0.8),
+      rgba(0, 191, 255, 0.7),
+      rgba(111, 0, 165, 0.75),
+      rgba(85, 0, 130, 0.7));
+  z-index: 1;
+}
+
+.contact-hero .container {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.contact-hero h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.contact-hero p {
+  font-size: 1.4rem;
+  margin-top: 15px;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.contact-hero {
+  position: relative;
+  height: 100vh;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRAnlfipeh_yxULk6LREMHsWuYM10Gkb_McIGO5Hs3uELkPtn3XYxCbJkCTxv9_aGsNQ&usqp=CAU');
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.contact-hero .icon {
+  font-size: 4rem;
+  color: #ff2b6d;
+  /* neon red-pink */
+  margin-bottom: 1rem;
+}
+
+.contact-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.contact-hero p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 576px) {
+  .contact-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .contact-hero .icon {
+    font-size: 3rem;
+  }
+}
+.link-cards {
+  background: linear-gradient(135deg,
+      rgba(50, 0, 90, 0.98),
+      rgba(0, 150, 200, 0.85),
+      rgba(80, 0, 120, 0.9),
+      rgba(60, 0, 100, 0.85));
+  color: #fff;
+}
+
+.output-box {
+ background: #f8f9fa;
+ border: 1px solid #ddd;
+ border-radius: 6px;
+ padding: 10px;
+ height: 200px;
+ overflow-y: auto;
+ font-size: 0.9rem;
+ font-family: monospace;
+}
+
+/* Floating Chatbot */
+#ai-chatbot {
+ position: fixed;
+ right: 20px;
+ bottom: 20px;
+ z-index: 9999;
+}
+
+#ai-chatbot .chatbot-toggle {
+ width: 54px;
+ height: 54px;
+ border-radius: 50%;
+ border: none;
+ background: linear-gradient(135deg, #4a008c, #00bfff, #6f00a5, #550082);
+ color: #fff;
+ box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+ cursor: pointer;
+}
+
+#ai-chatbot .chatbot-panel {
+ position: absolute;
+ right: 0;
+ bottom: 70px;
+ width: 340px;
+ max-height: 520px;
+ background: #0f0f13;
+ color: #fff;
+ border-radius: 12px;
+ box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+ display: none;
+ overflow: hidden;
+}
+
+#ai-chatbot .chatbot-panel.open { display: flex; flex-direction: column; }
+
+#ai-chatbot .chatbot-header {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 10px 12px;
+ background: linear-gradient(135deg, rgba(74,0,140,.95), rgba(0,191,255,.8));
+}
+
+#ai-chatbot .chatbot-header .title {
+ font-weight: 600;
+}
+
+#ai-chatbot .chatbot-close {
+ background: transparent;
+ border: none;
+ color: #fff;
+ font-size: 20px;
+ cursor: pointer;
+}
+
+#ai-chatbot .chatbot-body {
+ padding: 10px;
+ background: #0f0f13;
+}
+
+#ai-chatbot .messages {
+ height: 320px;
+ overflow-y: auto;
+ display: flex;
+ flex-direction: column;
+ gap: 8px;
+}
+
+#ai-chatbot .msg {
+ padding: 8px 10px;
+ border-radius: 8px;
+ font-size: 0.95rem;
+ line-height: 1.35rem;
+ white-space: pre-wrap;
+}
+
+#ai-chatbot .msg.user { background: #1e293b; align-self: flex-end; }
+#ai-chatbot .msg.assistant { background: #111827; border: 1px solid #263143; align-self: flex-start; }
+
+#ai-chatbot .chatbot-input {
+ display: flex;
+ gap: 8px;
+ padding: 10px;
+ border-top: 1px solid #1f2937;
+ background: #0b0f14;
+}
+
+#ai-chatbot .chatbot-input input {
+ flex: 1;
+ background: #0f172a;
+ border: 1px solid #1f2937;
+ border-radius: 8px;
+ color: #fff;
+ padding: 10px 12px;
+}
+
+#ai-chatbot .chatbot-input .send {
+ background: #2563eb;
+ color: #fff;
+ border: none;
+ border-radius: 8px;
+ padding: 10px 14px;
+ cursor: pointer;
+}
+
+@media (max-width: 480px) {
+ #ai-chatbot .chatbot-panel { width: 92vw; right: -8px; }
+}
+
+/* --- Global Typography & Layout Enhancements --- */
+body {
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+}
+
+.section {
+ padding: 72px 0;
+}
+
+.headline {
+ font-size: clamp(2rem, 1.2rem + 2.4vw, 3rem);
+ font-weight: 800;
+ letter-spacing: -0.02em;
+}
+
+.subhead {
+ font-size: clamp(1rem, 0.8rem + 0.8vw, 1.25rem);
+ color: #e9ecef;
+}
+
+.btn-primary-theme {
+ background: linear-gradient(135deg, #6a11cb, #2575fc);
+ color: #fff;
+ border: none;
+ padding: 12px 20px;
+ border-radius: 10px;
+ transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-primary-theme:hover {
+ transform: translateY(-2px);
+ box-shadow: 0 10px 24px rgba(37, 117, 252, .35);
+}
+
+/* --- Hero (Robotics) --- */
+.hero-pro {
+ position: relative;
+ min-height: 88vh;
+ display: grid;
+ grid-template-columns: 1.1fr 0.9fr;
+ align-items: center;
+ gap: 32px;
+ padding-top: 96px;
+ background: radial-gradient(1200px 600px at 10% -10%, rgba(111,0,165,.25), transparent 50%),
+             radial-gradient(900px 500px at 110% 0%, rgba(0,191,255,.18), transparent 45%),
+             linear-gradient(180deg, #0b0b12, #0e0e18);
+ color: #fff;
+}
+
+.hero-pro .copy {
+ z-index: 2;
+}
+
+.hero-pro .image-wrap {
+ position: relative;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+.hero-pro .image-wrap img {
+ width: 100%;
+ max-width: 520px;
+ height: auto;
+ filter: drop-shadow(0 30px 50px rgba(0,0,0,.5));
+}
+
+.hero-badges {
+ display: flex;
+ gap: 10px;
+ flex-wrap: wrap;
+}
+
+.badge-soft {
+ background: rgba(255,255,255,.08);
+ color: #cbd5e1;
+ border: 1px solid rgba(255,255,255,.12);
+ padding: 6px 10px;
+ border-radius: 999px;
+ font-size: 0.8rem;
+}
+
+/* --- Cards Polish --- */
+.feature-card {
+ background: linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,255,255,.9));
+ border: 1px solid #eef1f6;
+ border-radius: 16px;
+ box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+ transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.feature-card:hover {
+ transform: translateY(-4px);
+ box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+}
+
+.feature-icon {
+ display: inline-flex;
+ width: 56px;
+ height: 56px;
+ align-items: center;
+ justify-content: center;
+ border-radius: 12px;
+ background: linear-gradient(135deg, #4a008c, #00bfff);
+ color: #fff;
+ font-size: 1.35rem;
+}
+
+/* --- Definition Section --- */
+.definition-section {
+ background: linear-gradient(180deg, #0e0e18, #131323);
+ color: #e5e7eb;
+}
+
+.definition-card {
+ background: rgba(255,255,255,.03);
+ border: 1px solid rgba(255,255,255,.08);
+ border-radius: 14px;
+}
+
+/* --- Responsive Tweaks --- */
+@media (max-width: 992px) {
+ .hero-pro {
+   grid-template-columns: 1fr;
+   text-align: center;
+ }
+ .hero-pro .image-wrap { order: -1; }
+}

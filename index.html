@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGenetic AI</title>
+
+  <!-- Bootstrap, AOS & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-gradient">
+    <div class="container-fluid">
+      <a class="navbar-brand text-light" href="#">AGenetic AI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-3 ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-light" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="link.html">Link</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="launch.html">Launch AI</a></li>
+        </ul>
+       
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image: url('https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg');">
+        <div class="carousel-caption text-white text-start">
+          <h1>Welcome to Agenetic AI</h1>
+          <p>Explore the power of artificial intelligence and innovation.</p>
+          <a href="#" class="btn btn-theme">Get Started</a>
+        </div>
+      </div>
+      <div class="carousel-item" style="background-image: url('https://images.pexels.com/photos/9783353/pexels-photo-9783353.jpeg');">
+        <div class="carousel-caption text-white text-start">
+          <h1>AI That Evolves</h1>
+          <p>Experience adaptive intelligence like never before.</p>
+          <a href="#" class="btn btn-theme text-dark">Learn More</a>
+        </div>
+      </div>
+      <div class="carousel-item" style="background-image: url('https://images.pexels.com/photos/26545224/pexels-photo-26545224.jpeg');">
+        <div class="carousel-caption text-white text-start">
+          <h1>Tomorrow Starts Today</h1>
+          <p>Join the revolution in intelligent automation.</p>
+          <a href="#" class="btn btn-theme">Join Now</a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- About Section -->
+  <section class="custom-bg-gradient text-center text-md-start">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+          <img src="https://cdn-icons-png.flaticon.com/512/3079/3079029.png" alt="Genetic AI" class="img-fluid" style="max-height: 300px;" />
+        </div>
+        <div class="col-md-6" data-aos="fade-left" >
+          <h2 class="fw-bold mb-3 text-light">What is Agenetic AI?</h2>
+          <p class="lead text-white">
+            Agenetic AI uses the principles of <strong>natural selection</strong> and <strong>evolution</strong> to solve complex problems. It mimics biological evolution using techniques like <em>selection</em>, <em>crossover</em>, and <em>mutation</em>, evolving better solutions over time.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5" data-aos="fade-up">Key Features</h2>
+      <div class="row" id="features-container"></div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="py-5 bg-dark">
+    <div class="container">
+      <h2 class="text-center mb-5 text-light" data-aos="fade-up">How It Works</h2>
+      <div class="row" id="howCardsContainer"></div>
+    </div>
+  </section>
+
+  <!-- Demo Section -->
+  <section class="py-5 bg-light" id="demo">
+    <div class="container text-center">
+      <h2 class="mb-4 text-dark" data-aos="fade-up">Demo: Watch Genetic AI in Action</h2>
+      <div class="ratio ratio-16x9 mb-3" data-aos="zoom-in">
+        <iframe src="https://www.youtube.com/embed/9zfeTw-uFCw" title="Genetic Algorithm Demo" allowfullscreen></iframe>
+      </div>
+      <p class="text-muted" data-aos="fade-up" data-aos-delay="200">
+        This demo shows how solutions evolve generation by generation using genetic algorithms.
+      </p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-5 bg-dark text-white" id="testimonials">
+    <div class="container">
+      <h2 class="text-center mb-5" data-aos="fade-up">What People Say</h2>
+      <div class="row">
+        <div class="col-md-6 mb-4" data-aos="fade-right">
+          <blockquote class="blockquote">
+            <p>“Genetic AI gave us a whole new way to think about optimization.”</p>
+            <footer class="blockquote-footer text-white-50">Developer X</footer>
+          </blockquote>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-left">
+          <blockquote class="blockquote">
+            <p>“A breakthrough in adaptive problem-solving.”</p>
+            <footer class="blockquote-footer text-white-50">Researcher Y</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Subscribe Section -->
+<section class="subscribe-section text-white" id="subscribe">
+  <div class="container text-center">
+    <h2 data-aos="fade-up">Stay updated with the latest in Genetic AI</h2>
+    <p class="mb-4" data-aos="fade-up" data-aos-delay="100">Subscribe to our newsletter</p>
+    <form class="row justify-content-center" data-aos="fade-up" data-aos-delay="200">
+      <div class="col-md-6">
+        <div class="input-group shadow">
+          <input type="email" class="form-control rounded-start" placeholder="Enter your email" required>
+          <button class="btn btn-subscribe rounded-end" type="submit">Subscribe</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">Genetic AI</h5>
+          <p class="small text-muted">Inspired by evolution. Engineered for intelligent solutions.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+            <li><a href="#features" class="text-white text-decoration-none">Features</a></li>
+            <li><a href="#demo" class="text-white text-decoration-none">Demo</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold">Follow Us</h6>
+          <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-3"><i class="fab fa-github"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <hr class="border-secondary" />
+      <div class="text-center">
+        <p class="mb-0 small">&copy; 2025 Genetic AI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+   function search() {
+  const value = document.getElementById('input').value.toLowerCase().trim();
+
+  // mapping keywords to section IDs
+  const sections = {
+    "home": "heroCarousel",
+    "about": "about",         
+    "features": "features",
+    "how it works": "howitworks",
+    "demo": "demo",
+    "testimonials": "testimonials",
+    "subscribe": "subscribe",
+    "contact": "contact"
+  };
+
+  if (sections[value]) {
+    document.getElementById(sections[value]).scrollIntoView({ behavior: 'smooth' });
+  } else {
+    alert('Section not found: ' + value);
+  }
+}
+
+   fetch('data.json')
+  .then(response => response.json())
+  .then(data => {
+    // Features Section
+    const features = data.features;
+    const featuresContainer = document.getElementById("features-container");
+
+    for (let i = 0; i < features.length; i++) {
+      const feature = features[i];
+      featuresContainer.innerHTML += `
+        <div class="col-md-4 mb-4" data-aos="flip-left" data-aos-delay="${i * 100}">
+          <div class="card h-100 text-center shadow card-gradient">
+            <div class="card-body">
+              <div class="display-4">${feature.icon}</div>
+              <h5 class="card-title mt-3">${feature.title}</h5>
+              <p class="card-text">${feature.description}</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // How It Works Section
+    const steps = data.howItWorks;
+    const howContainer = document.getElementById("howCardsContainer");
+
+    for (let i = 0; i < steps.length; i++) {
+      const step = steps[i];
+      howContainer.innerHTML += `
+        <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="${(i + 1) * 100}">
+          <div class="how-card p-4 rounded bg-white text-dark shadow h-100">
+            <div class="icon display-4 mb-3">${step.icon}</div>
+            <h5 class="fw-bold">${step.title}</h5>
+            <p>${step.description}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    // Initialize AOS after content load
+    AOS.init();
+  })
+  .catch(error => console.error("Error loading data.json:", error));
+
+
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Set your Gemini API key globally (replace the placeholder)
+    window.GEMINI_API_KEY = window.GEMINI_API_KEY || 'AIzaSyCeSF9LvbkCcN9AJEu96KhsYH1rTyZ97hI';
+  </script>
+  <script src="chatbot.js"></script>
+</body>
+
+</html>

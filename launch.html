@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Launch AI</title>
+
+  <!-- Bootstrap + Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-gradient">
+    <div class="container-fluid">
+      <a class="navbar-brand text-light" href="#">AGenetic AI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-3 ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-light" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="link.html">Link</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="launch.html">Launch AI</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!-- Hero Section -->
+    <section class="about-hero d-flex align-items-center text-center text-white">
+        <div class="overlay"></div>
+        <div class="container position-relative" data-aos="fade-up">
+           <h1 class="display-4 fw-bold mb-3">Launch Genetic AI</h1>
+<p class="lead">Configure your simulation, run evolutionary algorithms, and see results instantly.</p>
+
+        </div>
+    </section>
+  <!-- Form + Output Section -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        
+        <!-- Form -->
+        <div class="col-lg-5">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Simulation Settings</h5>
+              <form id="aiForm">
+                <div class="mb-3">
+                  <label class="form-label">Problem Statement</label>
+                  <textarea id="problem" class="form-control" rows="2" placeholder="E.g., Optimize a pathfinding solution..."></textarea>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Population Size</label>
+                  <input type="number" id="population" class="form-control" value="100" min="10" max="1000">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Generations</label>
+                  <input type="number" id="generations" class="form-control" value="50" min="10" max="500">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Mutation Rate (%)</label>
+                  <input type="number" id="mutation" class="form-control" value="5" min="1" max="100">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Crossover Rate (%)</label>
+                  <input type="number" id="crossover" class="form-control" value="80" min="10" max="100">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  <i class="fa-solid fa-play me-2"></i> Run Simulation
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Output -->
+        <div class="col-lg-7">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Simulation Output</h5>
+              <div id="outputLog" class="output-box mb-3"></div>
+              <canvas id="resultChart" height="200"></canvas>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+<!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Genetic AI</h5>
+                    <p class="small text-muted">Inspired by evolution. Engineered for intelligent solutions.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="#features" class="text-white text-decoration-none">Features</a></li>
+                        <li><a href="#demo" class="text-white text-decoration-none">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Follow Us</h6>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-github"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <hr class="border-secondary" />
+            <div class="text-center">
+                <p class="mb-0 small">&copy; 2025 Genetic AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+  <!-- Scripts -->
+   <script>
+
+    // Mock Genetic Algorithm Simulation
+
+document.getElementById("aiForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const problem = document.getElementById("problem").value || "No problem defined";
+  const population = parseInt(document.getElementById("population").value);
+  const generations = parseInt(document.getElementById("generations").value);
+  const mutation = parseInt(document.getElementById("mutation").value);
+  const crossover = parseInt(document.getElementById("crossover").value);
+
+  const logBox = document.getElementById("outputLog");
+  logBox.innerHTML = "";
+
+  function log(msg) {
+    logBox.innerHTML += msg + "<br>";
+    logBox.scrollTop = logBox.scrollHeight;
+  }
+
+  log(`<b>Problem:</b> ${problem}`);
+  log(`Population: ${population}, Generations: ${generations}, Mutation: ${mutation}%, Crossover: ${crossover}%`);
+  log("Simulation starting...");
+
+  let fitnessData = [];
+
+  for (let gen = 1; gen <= generations; gen++) {
+    const bestFitness = Math.random() * (1 - 0.7) + 0.7;
+    fitnessData.push(bestFitness.toFixed(2));
+    if (gen % 10 === 0 || gen === generations) {
+      log(`Generation ${gen}: Best Fitness = ${bestFitness.toFixed(2)}`);
+    }
+  }
+
+  log("Simulation complete.");
+
+  const ctx = document.getElementById("resultChart").getContext("2d");
+  if (window.resultChart) window.resultChart.destroy();
+
+  window.resultChart = new Chart(ctx, {
+    type: "line",
+    data: {
+      labels: Array.from({length: generations}, (_, i) => `Gen ${i+1}`),
+      datasets: [{
+        label: "Best Fitness",
+        data: fitnessData,
+        borderColor: "#0d6efd",
+        backgroundColor: "rgba(13,110,253,0.2)",
+        fill: true,
+        tension: 0.25
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: { legend: { display: true } },
+      scales: {
+        y: { min: 0, max: 1, ticks: { stepSize: 0.1 } }
+      }
+    }
+  });
+});
+
+   </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // Set your Gemini API key globally (replace the placeholder)
+    window.GEMINI_API_KEY = window.GEMINI_API_KEY || 'AIzaSyCeSF9LvbkCcN9AJEu96KhsYH1rTyZ97hI';
+  </script>
+  <script src="chatbot.js"></script>
+  
+</body>
+</html>

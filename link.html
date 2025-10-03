@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resources - AGenetic</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-gradient">
+  <div class="container-fluid">
+    <a class="navbar-brand text-light" href="#">AGenetic AI</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-3 ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active text-light" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="link.html">Link</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="launch.html">Launch AI</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="about-hero d-flex align-items-center text-center text-white">
+  <div class="overlay"></div>
+  <div class="container position-relative" data-aos="fade-up">
+    <h1 class="display-4 fw-bold mb-3 text-light">Explore AI Resources</h1>
+    <p class="lead text-light">Combining AI with nature-inspired algorithms to create smarter and faster solutions for real-world problems.</p>
+  </div>
+</section>
+
+<!-- Resource Intro -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h1 class="fw-bold">AI Resource Library</h1>
+    <p class="lead">Find tools, APIs, datasets and more!</p>
+  </div>
+</section>
+
+
+<!-- Cards Section -->
+<div class="container">
+  <div class="row" id="linkCards"></div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Genetic AI</h5>
+        <p class="small text-muted">Inspired by evolution. Engineered for intelligent solutions.</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+          <li><a href="index.html#features" class="text-white text-decoration-none">Features</a></li>
+          <li><a href="index.html#demo" class="text-white text-decoration-none">Demo</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Follow Us</h6>
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-github"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+    <hr class="border-secondary" />
+    <div class="text-center">
+      <p class="mb-0 small">&copy; 2025 Genetic AI. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- JS Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  let resources = [];
+
+  // Load data.json and show all
+  fetch("data.json")
+    .then(response => response.json())
+    .then(data => {
+      resources = data.links || [];
+      renderLinks(resources);
+      AOS.init();
+    })
+    .catch(error => {
+      console.error("Error loading JSON:", error);
+      document.getElementById("linkCards").innerHTML =
+        `<p class="text-danger text-center">Failed to load resources.</p>`;
+    });
+
+  // Render resource cards
+  function renderLinks(list) {
+    const container = document.getElementById("linkCards");
+    container.innerHTML = "";
+
+    if (!list || list.length === 0) {
+      container.innerHTML = `<p class="text-muted text-center">No resources found.</p>`;
+      return;
+    }
+
+    list.forEach(link => {
+      const card = document.createElement("div");
+      card.className = "col-md-6 col-lg-4 mb-4";
+      card.innerHTML = `
+        <div class="card h-100" data-aos="fade-up">
+          <div class="link-cards h-100 border-0 shadow-lg text-center p-4">
+            <h5 class="card-title">${link.title}</h5>
+            <p class="card-text"><strong>Category:</strong> ${link.category}</p>
+            <p class="card-text">${link.description}</p>
+            <a href="${link.link}" target="_blank" class="btn btn-outline-info">Visit Now</a>
+          </div>
+        </div>
+      `;
+      container.appendChild(card);
+    });
+  }
+
+  // Filter links by category
+  function filterLinks(category, btn = null) {
+    if (!resources || resources.length === 0) return;
+
+    // Highlight selected button
+    document.querySelectorAll(".btn-outline-info").forEach(button => {
+      button.classList.remove("active");
+    });
+    if (btn) btn.classList.add("active");
+
+    const filtered = (category === "All")
+      ? resources
+      : resources.filter(link =>
+          link.category &&
+          link.category.trim().toLowerCase() === category.trim().toLowerCase()
+        );
+
+    renderLinks(filtered);
+  }
+
+  
+</script>
+<script>
+  // Set your Gemini API key globally (replace the placeholder)
+  window.GEMINI_API_KEY = window.GEMINI_API_KEY || 'AIzaSyCeSF9LvbkCcN9AJEu96KhsYH1rTyZ97hI';
+</script>
+<script src="chatbot.js"></script>
+
+</body>
+</html>

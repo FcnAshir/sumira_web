@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGenetic AI</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+ <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-gradient">
+    <div class="container-fluid">
+      <a class="navbar-brand text-light" href="#">AGenetic AI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-3 ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-light" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="link.html">Link</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link text-light" href="launch.html">Launch AI</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!-- Hero Section -->
+    <section class="about-hero d-flex align-items-center text-center text-white">
+        <div class="overlay"></div>
+        <div class="container position-relative" data-aos="fade-up">
+            <h1 class="display-4 fw-bold mb-3">Contact Genetic AI</h1>
+            <p class="lead">We’d love to hear from you!</p>
+        </div>
+    </section>
+
+   <!-- Contact Section -->
+<section class="py-5" style="background: linear-gradient(135deg, #2b0057, #5c00a3, #330060); color: #fff;">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Contact Form -->
+      <div class="col-md-7" data-aos="fade-right">
+        <h2 class="mb-4">Send Us a Message</h2>
+        <form id="contactForm">
+          <div class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input type="alphabets" class="form-control" id="name" placeholder="Enter your full name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <div id="formAlert" class="text-success mb-3" style="display:none;">Message sent successfully!</div>
+          <button type="submit" class="btn btn-outline-light">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-5" data-aos="fade-left">
+        <h2 class="mb-4">Contact Details</h2>
+        <ul class="list-unstyled">
+          <li class="mb-3"><i class="fas fa-envelope me-2"></i> support@ageneticai.com</li>
+          <li class="mb-3"><i class="fas fa-phone me-2"></i> +92 300 1234567</li>
+          <li class="mb-3"><i class="fas fa-map-marker-alt me-2"></i> Karachi, Pakistan</li>
+        </ul>
+        <div class="mt-4">
+          <h5>Follow Us</h5>
+          <a href="#" class="text-light me-3"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-light me-3"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-linkedin fa-lg"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold">Genetic AI</h5>
+                    <p class="small text-muted">Inspired by evolution. Engineered for intelligent solutions.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="#about" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="#features" class="text-white text-decoration-none">Features</a></li>
+                        <li><a href="#demo" class="text-white text-decoration-none">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Follow Us</h6>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-github"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <hr class="border-secondary" />
+            <div class="text-center">
+                <p class="mb-0 small">&copy; 2025 Genetic AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    const alertBox = document.getElementById('formAlert');
+
+    if (!name || !email || !message) {
+      alert("Please fill all fields correctly.");
+      return;
+    }
+
+    const nameRegex = /^[A-Za-z\s]+$/;
+    if (!name.match(nameRegex)) {
+      alert("Please enter a valid name.");
+      return;
+    }
+
+    const emailRegex = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+    if (!email.match(emailRegex)) {
+      alert("Please enter a valid email.");
+      return;
+    }
+
+  
+    const formData = {
+      name: name,
+      email: email,
+      message: message
+    };
+
+    console.log("Form Data Sent:", JSON.stringify(formData));
+
+    alertBox.style.display = 'block';
+    alertBox.textContent = "Message sent successfully!";
+
+  
+    document.getElementById('contactForm').reset();
+
+    
+    setTimeout(() => alertBox.style.display = 'none', 5000);
+  });
+</script>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Set your Gemini API key globally (replace the placeholder)
+    window.GEMINI_API_KEY = window.GEMINI_API_KEY || 'AIzaSyCeSF9LvbkCcN9AJEu96KhsYH1rTyZ97hI';
+  </script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
